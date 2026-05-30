@@ -1,0 +1,66 @@
+{
+  "name": "substrai-cdk-bedrock-agent",
+  "version": "0.2.0",
+  "description": "AWS CDK construct for deploying production-ready Bedrock AI agents with Lambda, DynamoDB, and OpenSearch",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "jsii",
+    "watch": "jsii -w",
+    "test": "jest",
+    "package": "jsii-pacmak"
+  },
+  "keywords": [
+    "aws",
+    "cdk",
+    "awscdk",
+    "aws-cdk",
+    "bedrock",
+    "agent",
+    "lambda",
+    "dynamodb",
+    "opensearch",
+    "rag",
+    "genai",
+    "construct"
+  ],
+  "author": {
+    "name": "Gaurav Kumar Sinha",
+    "email": "gaurav@substrai.dev",
+    "url": "https://substrai.dev"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/substrai/cdk-bedrock-agent",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/substrai/cdk-bedrock-agent.git"
+  },
+  "jsii": {
+    "outdir": "dist",
+    "targets": {
+      "python": {
+        "distName": "substrai-cdk-bedrock-agent",
+        "module": "substrai_cdk_bedrock_agent"
+      }
+    },
+    "tsc": {
+      "outDir": "lib",
+      "rootDir": "src"
+    }
+  },
+  "stability": "experimental",
+  "peerDependencies": {
+    "aws-cdk-lib": "^2.100.0",
+    "constructs": "^10.0.0"
+  },
+  "devDependencies": {
+    "aws-cdk-lib": "2.100.0",
+    "constructs": "10.0.0",
+    "jsii": "~5.0.0",
+    "jsii-pacmak": "^1.90.0",
+    "typescript": "~5.3.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0",
+    "ts-jest": "^29.0.0"
+  }
+}
